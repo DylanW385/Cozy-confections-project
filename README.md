@@ -1,7 +1,6 @@
-    -Dylan Willbanks
+-Dylan Willbanks
 
-
-    This is a portfolio style website for my wifes bakery. A place for customers
+This is a portfolio style website for my wifes bakery. A place for customers
 to easily see what is available and request specific products. With a feature to
 sort products on the shop page. The "buy now" button will link to their social 
 media page where they can order products by messaging.
