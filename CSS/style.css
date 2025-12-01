@@ -5,6 +5,9 @@
   }
   margin-right: 10px;
 }
+#social-icons img:hover {
+      transform: scale(1.1);
+}
 .navbar-toggler {
   width: auto !important;
   margin-left: auto !important;
