@@ -1,74 +1,101 @@
-#social-icons{
-    img {
-        width: 30px;
-        height: 30px;
-    }
-    margin-right: 10px;
+#social-icons {
+  img {
+    width: 30px;
+    height: 30px;
+  }
+  margin-right: 10px;
+}
+.navbar-toggler {
+  width: auto !important;
+  margin-left: auto !important;
 }
 .bebas-neue-regular {
   font-family: "Bebas Neue", sans-serif;
   font-weight: 400;
   font-style: normal;
-  color: #D58A1C
+  color: #d58a1c;
 }
 body {
-    background-color: #fdc4e5;
+  background-color: #fdc4e5;
 }
 .nav-item:hover {
-    transform: scale(1.1);
+  transform: scale(1.1);
 }
 h2 {
-    justify-content: center;
-    text-align: center;
-    margin-top: 20px;
-    font-family: 'Cursive', sans-serif;
-    font-size: 40px;;
+  justify-content: center;
+  text-align: center;
+  margin-top: 20px;
+  font-family: "Cursive", sans-serif;
+  font-size: 40px;
 }
 .carousel-item img {
-    border-radius: 15px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    justify-content: center;
-    margin: 10px auto;
-    size: 3844px 2275px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  justify-content: center;
+  margin: 10px auto;
+  size: 3844px 2275px;
 }
 .product-description {
-    font-family: "Bebas Neue", sans-serif;
-    font-size: 28px;
-    color:#8f3168;
-    margin: 20px 20%;
-    text-align: center;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 28px;
+  color: #8f3168;
+  margin: 20px 20%;
+  text-align: center;
 }
 .btn-secondary {
-    margin-left: 15%;
-    margin-bottom: 30px;
-    background-color: #D58A1C;
-    border: none;
-    font-family: "Bebas Neue", sans-serif;
-    font-size: 24px;
-    padding: 10px 20px;
-    border-radius: 5px;
-    cursor: pointer;
+  display: block;
+  margin: 0 auto;
+  max-width: 300px;
+  margin-bottom: 30px;
+  background-color: #d58a1c;
+  border: none;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 24px;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
 }
 .btn-secondary:hover {
-    background-color: #bf7a17;
+  background-color: #bf7a17;
 }
-.card{
-    border: none;
-    background-color:#fdc4e5;
-    display: block;
-    width: 100%;
+.card {
+  border: none;
+  background-color: #fdc4e5;
+  display: block;
+  width: 100%;
 }
-.card-body{
-    background-color:#fdc4e5;
-    color: rgb(83, 81, 81);
-    border: none;
+.card-body {
+  background-color: #fdc4e5;
+  color: rgb(83, 81, 81);
+  border: none;
 }
-.card-text{
-    text-align: center;
+.card-text {
+  text-align: center;
 }
-.card-img-top{
-    border-radius: 12px;
+.card-img-top {
+  border-radius: 12px;
 }
-.card-img-top:hover{
-    transform: scale(1.02);
+.card-img-top:hover {
+  transform: scale(1.02);
+}
+.cookie-request-section {
+  background-color: #fdcde9;
+  justify-content: center;
+  padding: 12% 12%;
+}
+.about-section {
+  justify-content: center;
+  padding: 0 12%;
+}
+form {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+input, textarea, button {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
 }
