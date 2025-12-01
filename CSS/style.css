@@ -45,7 +45,7 @@ h2 {
   margin: 20px 20%;
   text-align: center;
 }
-.btn-secondary {
+.btn-secondary{
   display: block;
   margin: 0 auto;
   max-width: 300px;
@@ -60,6 +60,9 @@ h2 {
 }
 .btn-secondary:hover {
   background-color: #bf7a17;
+}
+a{
+    text-decoration: none;
 }
 .card {
   border: none;
