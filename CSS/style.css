@@ -18,6 +18,9 @@
   font-style: normal;
   color: #d58a1c;
 }
+img:hover{
+    transform: scale(1.009);
+}
 body {
   background-color: #fdc4e5;
 }
